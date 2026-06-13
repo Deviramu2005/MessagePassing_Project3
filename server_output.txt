@@ -1,0 +1,3 @@
+Server waiting...
+Received: 5
+Sent square: 25

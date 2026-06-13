@@ -1,0 +1,2 @@
+Sent: 5
+Received square: 25
